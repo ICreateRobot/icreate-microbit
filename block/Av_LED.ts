@@ -1,6 +1,6 @@
 //LED模块
 namespace Microbit {
-    //% blockId=LEDR block="Red LED %pin swicth $ledstate "
+    //% blockId=LEDR block="Red LED %pin switch $ledstate "
     //% ledstate.shadow="toggleOnOff"
     //% pin.fieldEditor="gridpicker"
     //% pin.fieldOptions.width=220
@@ -119,7 +119,7 @@ namespace Microbit {
     }
 
 
-    //% blockId=LEDY block="Yellow LED %pin swicth $ledstate "
+    //% blockId=LEDY block="Yellow LED %pin switch $ledstate "
     //% ledstate.shadow="toggleOnOff"
     //% pin.fieldEditor="gridpicker"
     //% pin.fieldOptions.width=220
