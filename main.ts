@@ -588,9 +588,7 @@ namespace Microbit {
     }
 
     //% blockId=sonarbit
-    //% weight=29
-
-    
+    //% weight=29    
     //% subcategory=Sensor
     //% blockId=sonar_ping block="Ultrasonic Sensor %ultpins units %unit"
     //% ultpins.fieldEditor="gridpicker"
@@ -646,7 +644,7 @@ namespace Microbit {
         distance = d * 34 / 2000;
         switch (unit) {
             case PingUnit.Centimeters: return Math.round(distance);
-            case PingUnit.Inches: return Math.round(distance / 30.48);
+            case PingUnit.Inches: return Math.round(distance / 2.54);
             default: return Math.round(d);
         }
     }
